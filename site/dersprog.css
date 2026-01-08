@@ -1,0 +1,60 @@
+/* Sınav sayfası özel alanı */
+.sinav-icerik-alani {
+    width: 100%;
+    padding: 50px 40px;
+    background-color: #eee; /* Görseldeki gri ton */
+    min-height: 500px;
+}
+
+.sinav-baslik {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.duyuru-metni, .aciklama-metni {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.duyuru-metni a {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* Yeni Tablo Tasarımı */
+.sinav-tablosu-yeni {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: transparent;
+}
+
+.sinav-tablosu-yeni th, .sinav-tablosu-yeni td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: left;
+}
+
+.sinav-tablosu-yeni th {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Sağ sütundaki indirme linklerini ortalar */
+.sinav-tablosu-yeni td:last-child, .sinav-tablosu-yeni th:last-child {
+    text-align: center;
+    width: 30%;
+}
+
+.sinav-tablosu-yeni td a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sinav-tablosu-yeni td a:hover {
+    text-decoration: underline;
+}

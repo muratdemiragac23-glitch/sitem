@@ -1,0 +1,10 @@
+ul {
+    margin-left: 40px; /* Listeyi komple sağa iter */
+    padding-left: 0;
+    list-style-position: outside; /* Noktaların metin hizasının dışında kalmasını sağlar */
+}
+
+li {
+    margin-bottom: 8px; /* Satır aralarını açarak daha okunur yapar */
+    font-family: Arial, sans-serif;
+}
